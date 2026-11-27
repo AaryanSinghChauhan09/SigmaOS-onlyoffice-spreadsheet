@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-onlyoffice-spreadsheet"
+version = "0.1.0"
+category = "productivity"
+description = "SigmaOS OnlyOffice — Spreadsheet component"
