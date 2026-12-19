@@ -1,6 +1,6 @@
 ---
 name: sigmaos-onlyoffice-spreadsheet-maintenance
-description: Maintain SigmaOS-onlyoffice-spreadsheet (system): SigmaOS OnlyOffice — Spreadsheet component
+description: "Maintain SigmaOS-onlyoffice-spreadsheet (system): SigmaOS OnlyOffice — Spreadsheet component"
 ---
 
 # SigmaOS-onlyoffice-spreadsheet Maintenance & Parity Skill
