@@ -1,6 +1,6 @@
 # SigmaOS-onlyoffice-spreadsheet
 
-- **Description:** SigmaOS OnlyOffice — Spreadsheet component
+- **Description:** OnlyOffice spreadsheet library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** none detected
