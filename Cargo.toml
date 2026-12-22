@@ -3,7 +3,7 @@ name = "sigmaos_onlyoffice_spreadsheet"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS OnlyOffice — Spreadsheet component"
+description = "OnlyOffice spreadsheet library"
 
 [[bin]]
 name = "onlyoffice-sheet"
