@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-onlyoffice-spreadsheet"
 version = "0.1.0"
-category = "productivity"
+category = "Components"
 description = "OnlyOffice spreadsheet library"
 language = "rust"
 license = "GPL-3.0-or-later"
